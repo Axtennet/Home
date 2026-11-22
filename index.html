@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AXTEN – Werkzeuge, Wissen &amp; Spiele</title>
+  <meta name="description" content="AXTEN: Webtools, Lernseiten und Spiele. Von Any2EXE bis zur Arcade – alle Projekte an einem Ort.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Crect x='6' y='18' width='52' height='28' rx='12' fill='none' stroke='%23ff3b3b' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="AXTEN – Startseite">AXTEN</a>
+    <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav" class="nav">
+      <a href="#projekte">Projekte</a>
+      <a href="#about">Über AXTEN</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="logo-wrap">
+        <svg class="logo" viewBox="0 0 1000 400" role="img" aria-label="AXTEN Logo">
+          <defs>
+            <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+              <feGaussianBlur stdDeviation="6" result="b1"/>
+              <feGaussianBlur stdDeviation="14" in="SourceGraphic" result="b2"/>
+              <feMerge>
+                <feMergeNode in="b2"/>
+                <feMergeNode in="b1"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <g class="neon" filter="url(#glow)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+            <rect class="frame" x="30" y="60" width="940" height="280" rx="90"/>
+            <rect class="frame inner" x="68" y="98" width="864" height="204" rx="62"/>
+            <text class="word" x="500" y="258" text-anchor="middle" textLength="740" lengthAdjust="spacingAndGlyphs">AXTEN</text>
+          </g>
+        </svg>
+      </div>
+      <p class="tagline">Werkzeuge. Wissen. Spiele.</p>
+      <p class="sub">Acht Projekte, die zeigen, was im Browser alles möglich ist – von Programmier-Tools bis zur Arcade.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projekte">Projekte entdecken</a>
+        <a class="btn" href="#about">Mehr erfahren</a>
+      </div>
+      <ul class="stats">
+        <li><strong data-count="8">0</strong><span>Projekte</span></li>
+        <li><strong data-count="4">0</strong><span>Spiele in der Arcade</span></li>
+        <li><strong data-count="3">0</strong><span>Spiele im Punktezettel</span></li>
+        <li><strong data-count="0">0</strong><span>Installation nötig</span></li>
+      </ul>
+    </section>
+
+    <!-- PROJEKTE -->
+    <section class="section" id="projekte">
+      <div class="section-head reveal">
+        <h2>Unsere Projekte</h2>
+        <p>Alles läuft direkt im Browser. Klick auf eine Karte und leg los.</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="filters" role="group" aria-label="Projekte filtern">
+          <button class="chip active" data-filter="alle">Alle</button>
+          <button class="chip" data-filter="tools">Tools</button>
+          <button class="chip" data-filter="wissen">Wissen</button>
+          <button class="chip" data-filter="spiele">Spiele</button>
+          <button class="chip" data-filter="kreativ">Kreativ</button>
+        </div>
+        <label class="search">
+          <span class="sr-only">Projekte durchsuchen</span>
+          <input type="search" id="search" placeholder="Suchen …" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="cards" id="cards">
+        <a class="card reveal" data-cat="tools" href="https://mecon-games.github.io/Any2EXE/" target="_blank" rel="noopener">
+          <span class="tag">Tool</span>
+          <h3>Any2EXE</h3>
+          <p>Wandelt programmierte Projekte direkt in EXE-Dateien um – ohne Umwege.</p>
+          <span class="go">Öffnen →</span>
+        </a>
+        <a class="card reveal" data-cat="spiele" href="https://mecon-games.github.io/Punktezettel/" target="_blank" rel="noopener">
+          <span class="tag">Spiele</span>
+          <h3>Punktezettel</h3>
+          <p>Scoreboard für Gwent, Flip 7 und Skyjo. Nie wieder Zettel und Stift suchen.</p>
+          <span class="go">Öffnen →</span>
+        </a>
+        <a class="card reveal" data-cat="tools" href="https://mecon-games.github.io/Compilio/" target="_blank" rel="noopener">
+          <span class="tag">Tool</span>
+          <h3>Compilio</h3>
+          <p>Webseiten direkt im Web programmieren: Code schreiben und das Ergebnis sofort sehen.</p>
+          <span class="go">Öffnen →</span>
+        </a>
+        <a class="card reveal" data-cat="wissen" href="https://mecon-games.github.io/Informatio/" target="_blank" rel="noopener">
+          <span class="tag">Wissen</span>
+          <h3>Informatio</h3>
+          <p>Nützliches Informatik-Wissen für Abiturienten, verständlich aufbereitet.</p>
+          <span class="go">Öffnen →</span>
+        </a>
+        <a class="card reveal" data-cat="wissen" href="https://mecon-games.github.io/Encryptio/" target="_blank" rel="noopener">
+          <span class="tag">Wissen</span>
+          <h3>Encryptio</h3>
+          <p>Bedien die Enigma-Maschine selbst und lerne, wie sie funktioniert.</p>
+          <span class="go">Öffnen →</span>
+        </a>
+        <a class="card reveal" data-cat="kreativ" href="https://mecon-games.github.io/Tintenfass/" target="_blank" rel="noopener">
+          <span class="tag">Kreativ</span>
+          <h3>Tintenfass</h3>
+          <p>Ein Schreibprogramm für Old-School-Schreiber: ruhig, klar und ohne Ablenkung.</p>
+          <span class="go">Öffnen →</span>
+        </a>
+        <a class="card reveal" data-cat="tools" href="https://mecon-games.github.io/Webwerk/" target="_blank" rel="noopener">
+          <span class="tag">Tool</span>
+          <h3>Webwerk</h3>
+          <p>Lade Webseiten hoch und bearbeite sie direkt, ganz ohne Programmieren.</p>
+          <span class="go">Öffnen →</span>
+        </a>
+        <a class="card reveal" data-cat="spiele" href="https://mecon-games.github.io/Arcade/" target="_blank" rel="noopener">
+          <span class="tag">Spiele</span>
+          <h3>Arcade</h3>
+          <p>Tetris, Space Invaders, Tron und Qix: Klassiker in einer Spielhalle.</p>
+          <span class="go">Öffnen →</span>
+        </a>
+      </div>
+      <p class="empty" id="empty" hidden>Keine Projekte gefunden. Versuch einen anderen Suchbegriff.</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <h2>Über AXTEN</h2>
+        <p>Kleine Seiten mit klarem Zweck.</p>
+      </div>
+      <div class="about-grid">
+        <article class="panel reveal">
+          <h3>Direkt im Browser</h3>
+          <p>Kein Download, keine Anmeldung. Jedes Projekt öffnet sich mit einem Klick und läuft auf jedem Gerät.</p>
+        </article>
+        <article class="panel reveal">
+          <h3>Lernen und Verstehen</h3>
+          <p>Von der Enigma bis zum Abi-Wissen: Informatik wird greifbar, wenn man sie ausprobieren kann.</p>
+        </article>
+        <article class="panel reveal">
+          <h3>Spaß nicht vergessen</h3>
+          <p>Arcade-Klassiker und ein Punktezettel für den Spieleabend sorgen für die richtige Abwechslung.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="section contact" id="kontakt">
+      <div class="panel big reveal">
+        <h2>Neugierig geworden?</h2>
+        <p>Alle Projekte findest du auch auf GitHub. Schau vorbei, probier etwas aus oder wirf einen Blick in den Code.</p>
+        <div class="cta">
+          <a class="btn primary" href="https://github.com/mecon-games" target="_blank" rel="noopener">AXTEN auf GitHub</a>
+          <a class="btn" href="#projekte">Zurück zu den Projekten</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="brand small">AXTEN</span>
+    <span>© <span id="year">2026</span> AXTEN. Alle Rechte vorbehalten.</span>
+    <a href="#top">Nach oben ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
